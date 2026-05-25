@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wingskyo1 | Creative Developer Hub</title>
+    <meta name="description" content="Welcome to wingskyo1's creative workspace. Explore portfolio, interactive showcases, and modern frontend development.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Ambient Background Orbs -->
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" id="nav-logo">
+                <span class="logo-symbol">&lt;/&gt;</span>
+                <span class="logo-text">wingskyo1</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-item active">關於我</a>
+                <a href="#skills" class="nav-item">核心技術</a>
+                <a href="#projects" class="nav-item">精選專案</a>
+                <a href="#contact" class="nav-item">聯絡合作</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-glow" id="btn-theme-toggle">
+                    <span class="btn-text">探索模式</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="about" class="section hero-section">
+            <div class="hero-card glass-card">
+                <div class="hero-grid">
+                    <div class="hero-info">
+                        <div class="badge-container">
+                            <span class="status-badge">
+                                <span class="pulse-dot"></span>
+                                開放合作中
+                            </span>
+                        </div>
+                        <h1 class="hero-title">
+                            嗨，我是 <span class="gradient-text">wingskyo1</span>
+                        </h1>
+                        <h2 class="hero-subtitle">
+                            我是一名 <span class="typing-text" id="typing-target">網頁工程師</span><span class="typed-cursor">|</span>
+                        </h2>
+                        <p class="hero-description">
+                            熱衷於打造具備「極致視覺美感」與「極佳互動體驗」的網頁應用。專注於現代前端技術、微動畫設計以及流暢的介面體驗，致力於將創意轉化為程式碼。
+                        </p>
+                        <div class="cta-group">
+                            <a href="#projects" class="btn btn-primary">
+                                <span>瀏覽我的專案</span>
+                                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary">
+                                <span>與我聊聊</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="avatar-wrapper">
+                            <div class="avatar-glow"></div>
+                            <div class="avatar-container">
+                                <!-- Modern Coding Art SVG -->
+                                <svg class="avatar-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="avatar-grad-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#8B5CF6" />
+                                            <stop offset="100%" stop-color="#EC4899" />
+                                        </linearGradient>
+                                        <linearGradient id="avatar-grad-2" x1="0%" y1="100%" x2="100%" y2="0%">
+                                            <stop offset="0%" stop-color="#06B6D4" />
+                                            <stop offset="100%" stop-color="#3B82F6" />
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Rotating geometric code graphics -->
+                                    <circle cx="100" cy="100" r="85" stroke="url(#avatar-grad-1)" stroke-width="1.5" stroke-dasharray="10 5" class="rotator-cw" />
+                                    <circle cx="100" cy="100" r="70" stroke="url(#avatar-grad-2)" stroke-width="1" stroke-dasharray="40 20" class="rotator-ccw" />
+                                    <!-- Central Tech Symbol -->
+                                    <path d="M85 85 L70 100 L85 115 M115 85 L130 100 L115 115" stroke="url(#avatar-grad-1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="pulse-element" />
+                                    <path d="M107 80 L93 120" stroke="url(#avatar-grad-2)" stroke-width="3" stroke-linecap="round" class="pulse-element" />
+                                    <!-- Floating Tech particles -->
+                                    <circle cx="50" cy="60" r="3" fill="#EC4899" class="floater-1" />
+                                    <circle cx="150" cy="140" r="4" fill="#06B6D4" class="floater-2" />
+                                    <circle cx="160" cy="70" r="2.5" fill="#8B5CF6" class="floater-3" />
+                                    <circle cx="45" cy="130" r="3.5" fill="#3B82F6" class="floater-4" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="section-header">
+                <h2 class="section-title">核心技術 <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">融合設計感與邏輯思維的技術堆疊</p>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Frontend Glass Card -->
+                <div class="skill-card glass-card hover-trigger">
+                    <div class="skill-icon-wrap primary-glow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-8 h-8">
+                            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5" />
+                            <polyline points="12 22 12 12" />
+                            <polyline points="22 8.5 12 12 2 8.5" />
+                            <polyline points="22 15.5 12 12 2 15.5" />
+                        </svg>
+                    </div>
+                    <h3>前端開發 (Frontend)</h3>
+                    <p class="skill-desc">精通現代網頁標準，致力於高效能、跨瀏覽器、響應式（Responsive）的精緻介面實現。</p>
+                    <ul class="skill-tags">
+                        <li>HTML5 / CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>TypeScript</li>
+                        <li>React.js</li>
+                        <li>TailwindCSS</li>
+                    </ul>
+                </div>
+
+                <!-- Interactive Design Card -->
+                <div class="skill-card glass-card hover-trigger">
+                    <div class="skill-icon-wrap secondary-glow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-8 h-8">
+                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" />
+                            <path d="M12 6V12L16 14" />
+                        </svg>
+                    </div>
+                    <h3>互動與動畫 (Interactive)</h3>
+                    <p class="skill-desc">運用 CSS Transitions/Animations 與 JavaScript，創造能呼吸、能與滑鼠產生共鳴的微互動體驗。</p>
+                    <ul class="skill-tags">
+                        <li>CSS Keyframes</li>
+                        <li>Web Animation API</li>
+                        <li>SVG Animations</li>
+                        <li>Canvas Interactive</li>
+                        <li>Scroll Effects</li>
+                    </ul>
+                </div>
+
+                <!-- Tools & Workflows Card -->
+                <div class="skill-card glass-card hover-trigger">
+                    <div class="skill-icon-wrap tertiary-glow">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-8 h-8">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                        </svg>
+                    </div>
+                    <h3>開發工具 (Tools)</h3>
+                    <p class="skill-desc">擁抱敏捷開發，熟悉現代化建置工具與版本控制，確保專案架構乾淨、部署迅速。</p>
+                    <ul class="skill-tags">
+                        <li>Git & GitHub</li>
+                        <li>Vite / Webpack</li>
+                        <li>npm / yarn / uv</li>
+                        <li>Chrome DevTools</li>
+                        <li>GitHub Pages</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="section-header">
+                <h2 class="section-title">精選專案 <span class="gradient-text">Showcase</span></h2>
+                <p class="section-subtitle">見證創意落地與視覺碰撞的精彩瞬間</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-card hover-glow">
+                    <div class="project-img-container">
+                        <div class="project-img-placeholder p-gradient-1">
+                            <div class="project-overlay-logo">
+                                <span class="project-symbol">🌌</span>
+                            </div>
+                        </div>
+                        <div class="project-meta-tags">
+                            <span class="p-tag">React</span>
+                            <span class="p-tag">Tailwind</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Aetherial Dashboard</h3>
+                        <p class="project-text">
+                            一款融合了半透明玻璃質感與即時數據圖表的太空監測後台，具備動態卡片滑動與自定義主題色切換功能。
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank" rel="noopener">
+                                <span>線上預覽</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                            </a>
+                            <a href="#" class="project-link-github" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card hover-glow">
+                    <div class="project-img-container">
+                        <div class="project-img-placeholder p-gradient-2">
+                            <div class="project-overlay-logo">
+                                <span class="project-symbol">🍃</span>
+                            </div>
+                        </div>
+                        <div class="project-meta-tags">
+                            <span class="p-tag">Vanilla JS</span>
+                            <span class="p-tag">CSS Grid</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Chronos Task Board</h3>
+                        <p class="project-text">
+                            輕量級、極簡風格的任務看板。專注於流暢的微動畫拖曳反饋，並深度優化行動端手勢操作。
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank" rel="noopener">
+                                <span>線上預覽</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                            </a>
+                            <a href="#" class="project-link-github" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card hover-glow">
+                    <div class="project-img-container">
+                        <div class="project-img-placeholder p-gradient-3">
+                            <div class="project-overlay-logo">
+                                <span class="project-symbol">🧬</span>
+                            </div>
+                        </div>
+                        <div class="project-meta-tags">
+                            <span class="p-tag">SVG Anim</span>
+                            <span class="p-tag">Interactive</span>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">NeuraLink Soundscape</h3>
+                        <p class="project-text">
+                            一款基於網頁音效 API 與 SVG 重力粒子系統的音量視覺化實驗，能依據使用者的音訊輸入生成美麗的極光流體。
+                        </p>
+                        <div class="project-links">
+                            <a href="#" class="project-link" target="_blank" rel="noopener">
+                                <span>線上預覽</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-4 h-4"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+                            </a>
+                            <a href="#" class="project-link-github" target="_blank" rel="noopener">
+                                <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-header">
+                <h2 class="section-title">聯絡合作 <span class="gradient-text">Contact</span></h2>
+                <p class="section-subtitle">隨時與我聯繫，開啟精彩的新專案</p>
+            </div>
+
+            <div class="contact-container glass-card">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>期待與您交流！</h3>
+                        <p class="contact-desc">
+                            不論您是需要客製化網站開發、尋求技術合作，或是只是想聊聊最新的前端技術，都非常歡迎隨時聯絡我。
+                        </p>
+                        
+                        <div class="contact-methods">
+                            <!-- Email -->
+                            <div class="contact-method-item">
+                                <div class="c-icon-wrap">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                                </div>
+                                <div class="c-details">
+                                    <span class="c-label">電子信箱</span>
+                                    <a href="mailto:wingskyo1@example.com" class="c-value">wingskyo1@example.com</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Location -->
+                            <div class="contact-method-item">
+                                <div class="c-icon-wrap">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                                </div>
+                                <div class="c-details">
+                                    <span class="c-label">所在地</span>
+                                    <span class="c-value">台灣 (Taiwan)</span>
+                                </div>
+                            </div>
+
+                            <!-- GitHub Profile Link -->
+                            <div class="contact-method-item">
+                                <div class="c-icon-wrap">
+                                    <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                                </div>
+                                <div class="c-details">
+                                    <span class="c-label">GitHub</span>
+                                    <a href="https://github.com/wingskyo1" class="c-value" target="_blank" rel="noopener">github.com/wingskyo1</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contact-form" onsubmit="event.preventDefault(); alert('感謝您的來信！(這是一個示範表單)');">
+                        <div class="form-group">
+                            <label for="form-name">您的名字</label>
+                            <input type="text" id="form-name" placeholder="例如：王小明" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">您的電子信箱</label>
+                            <input type="email" id="form-email" placeholder="example@gmail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">您的訊息</label>
+                            <textarea id="form-message" rows="4" placeholder="請輸入您想說的話..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>發送訊息</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 wingskyo1. Powered by HTML5 & Vanilla CSS.</p>
+            <div class="footer-back-to-top">
+                <a href="#" class="btn-top">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-5 h-5"><polyline points="18 15 12 9 6 15"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Logic Script -->
+    <script src="app.js"></script>
+</body>
+</html>
